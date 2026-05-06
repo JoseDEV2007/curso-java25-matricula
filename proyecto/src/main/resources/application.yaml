@@ -1,0 +1,26 @@
+#server:
+#  port: 9494
+spring:
+  jpa:
+    database: postgresql
+    show-sql: false
+    hibernate:
+      ddl-auto: update
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5432/mito_sales_2026_matricula
+    username: admin
+    password: admin123
+
+  threads:
+    virtual:
+      enabled: true
+  profiles:
+    active: dev
+
+
+jwt:
+  secret: EIu9S7cvZUnPJWezau3rKUCxj4BLtpCVzhVSyam93prJOxofs7688P0OD5tmTIsLL6u7G9HpXvT
+  #sql:
+  #  init:
+  #    schema-locations: sistemas
